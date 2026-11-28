@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">مهمتي - Mahamti</string>
+    <string name="title_activity_main">مهمتي - Mahamti</string>
+    <string name="package_name">com.mahamti.app</string>
+    <string name="custom_url_scheme">com.mahamti.app</string>
+</resources>

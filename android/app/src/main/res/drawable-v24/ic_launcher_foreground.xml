@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Architectural rounded frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.14"
+        android:pathData="M34,26 L74,26 A8,8 0 0 1 82,34 L82,74 A8,8 0 0 1 74,82 L34,82 A8,8 0 0 1 26,74 L26,34 A8,8 0 0 1 34,26 Z" />
+    <!-- Crisp geometric checkmark emblem representing Mahamti -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="7.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38,55 L49,66 L71,42" />
+    <!-- Top accent bar -->
+    <path
+        android:fillColor="#99F6E4"
+        android:pathData="M38,34 L58,34 A2.5,2.5 0 0 1 58,39 L38,39 A2.5,2.5 0 0 1 38,34 Z" />
+</vector>

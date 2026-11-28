@@ -1,0 +1,8 @@
+{
+  "name": "Remix مهمتي - Mahamti",
+  "description": "منصة متكاملة لإدارة الشركات والمشاريع والموظفين والمهام والتواصل مع العملاء باللغة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
